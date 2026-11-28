@@ -52,10 +52,11 @@ I take messy data, clean it, question it, and turn it into answers a business ca
 - Found that orders incorrectly marked "ready" had double the rider wait (8.7 vs 4.4 min) and delay rate (15.3% vs 7.9%).
 - Peak hours carried 58.6% of orders with a higher delay rate (9.1% vs 7.7%). Built with Pandas, NumPy, Matplotlib and Seaborn.
 
-### 🛍️ [Indian Retail Performance Analysis](https://github.com/VaishaliThati/Indian-retail-performance-analysis-using-excel) | Excel, Power Pivot, DAX
+### 🛍️ [Indian Retail Performance Analysis](https://github.com/VaishaliThati/Indian-retail-performance-analysis-using-excel) | Excel, Power Pivot, DAX (synthetic dataset)
 - Built a star-schema data model (sales fact table plus date, item, outlet and customer tables) in Excel Power Pivot.
-- Created KPIs with DAX: net sales, profit, profit margin %, quantity, invoices and average discount %.
-- Designed a one-page interactive dashboard with slicers covering profit by product, outlet performance and discount vs profitability.
+- Wrote DAX measures for profit margin % and average purchase per invoice, alongside PivotTable KPIs for sales, profit, quantity and discounts.
+- Designed a one-page dashboard with 5 charts and slicers for category, subcategory, region, state and customer type.
+- Found that discounts cut margin from 38% to 27% at 15% off without raising units per invoice.
 
 ### 🚗 [Automobile Sales Dashboard](https://github.com/VaishaliThati/automobile-sales-analysis-powerbi) | Power BI, Power Query, DAX
 - Built a 3-page Power BI dashboard (Sales, Product, Customer) on 2,747 order lines from 298 orders (public sample dataset).
