@@ -68,11 +68,10 @@ I take messy data, clean it, question it, and turn it into answers a business ca
 - Built cohort, RFM and customer lifetime value analyses on purchase behavior and retention.
 - Found that the top 20% of customers account for 59% of total spend; used Excel for visual reporting.
 
-### 👥 [HR Analytics Dashboard](https://github.com/VaishaliThati/HR-Analytics-Dashboard-PowerBI) | Power BI (Team Project)
-- College team project (4 members) analyzing employee attendance and workforce presence patterns.
-- My role: team leader, analyst and dashboard developer.
-- Built interactive dashboards using Power BI, Power Query and DAX.
-- Tracked Presence %, WFH % and Sick Leave %.
+### 👥 [HR Analytics Dashboard](https://github.com/VaishaliThati/HR-Analytics-Dashboard-PowerBI) | Power BI (Final-Year Mini Project)
+- Led a 4-member college team: coordinated with faculty, oversaw the documentation, and developed the dashboard and analysis.
+- Combined monthly Excel attendance sheets in Power Query and built interactive dashboards with DAX.
+- Tracked Presence %, WFH % and Sick Leave %; found presence was lowest on Thursdays and Fridays (about 78%, against 83 to 84% from Monday to Wednesday).
 
 # 🔍 Lessons My Projects Taught Me
 
